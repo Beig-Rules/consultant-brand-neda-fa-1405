@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ندا رضایی | مشاور برندینگ</title>
+  <style>
+    :root { --bg:#0a0a0a; --text:#eee; --accent:#bb86fc; --card:#161616; }
+    body.light { --bg:#fff; --text:#111; --accent:#7c4dff; --card:#fafafa; }
+    body { font-family: Vazirmatn, Tahoma, sans-serif; background:var(--bg); color:var(--text); margin:0; }
+    header { padding:1.5rem 2rem; display:flex; justify-content:space-between; align-items:center; }
+    .hero { text-align:center; padding:5rem 1.5rem; }
+    .hero h1 { font-size:2.8rem; }
+    .btn { background:var(--accent); color:#000; padding:0.8rem 2rem; border-radius:6px; text-decoration:none; font-weight:600; }
+    .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.5rem; padding:3rem 2rem; max-width:1000px; margin:0 auto; }
+    .card { background:var(--card); padding:1.8rem; border-radius:10px; }
+    footer { text-align:center; padding:2rem; opacity:0.6; }
+    .toggle { background:none; border:1px solid #333; color:var(--text); padding:0.3rem 0.7rem; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>ندا رضایی</strong>
+    <button class="toggle" onclick="document.body.classList.toggle('light')">تم</button>
+  </header>
+  <section class="hero">
+    <h1>برند شخصی که فروش می‌سازد</h1>
+    <p style="max-width:600px;margin:1rem auto 2rem;opacity:0.85;">مشاوره برندینگ، محتوا و موقعیت‌سازی برای کارآفرینان و مشاوران ایرانی.</p>
+    <a href="#contact" class="btn">درخواست مشاوره</a>
+  </section>
+  <section class="services">
+    <div class="card"><h3>استراتژی برند</h3><p>تعریف هویت، پیام و تمایز رقابتی.</p></div>
+    <div class="card"><h3>محتوای فروش</h3><p>سیستم محتوای لینکدین و اینستاگرام.</p></div>
+    <div class="card"><h3>موقعیت شخصی</h3><p>پوزیشنینگ به عنوان مرجع معتبر در نیچ.</p></div>
+  </section>
+  <footer>© 1405 ندا رضایی | One-Page Studio</footer>
+</body>
+</html>
